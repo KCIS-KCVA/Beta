@@ -254,5 +254,16 @@
   "shop.eventsCta": "Explore Events",
   "profile.back": "Back to Leadership",
   "profile.loading": "Loading profile…",
-  "profile.notFound": "Profile not found."
+  "profile.notFound": "Profile not found.",
+  "race.label": "Quick event navigation",
+  "race.find": "Find My Race",
+  "race.volleyball": "Volleyball",
+  "race.frisbee": "Frisbee",
+  "race.basketball": "Basketball",
+  "home.whatEyebrow": "ABOUT THE LEAGUE",
+  "home.whatTitle": "WHAT IS KCVA",
+  "home.whatBody": "KCVA is a student-driven high school varsity sports league connecting school teams through volleyball, ultimate frisbee, and basketball. We build competitive tournaments, a strong campus community, and real experience for young organizers.",
+  "home.whatCta": "Learn More",
+  "home.partnersTitle": "PARTNERS",
+  "home.partnersCta": "Become a Partner"
 }

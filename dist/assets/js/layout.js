@@ -93,6 +93,30 @@
     var t = i18n.t;
     return (
       '<header class="site-header">' +
+      '<div class="race-bar" role="navigation" aria-label="' +
+      t('race.label') +
+      '"><div class="shell race-shell">' +
+      '<a class="race-link race-link--find" href="' +
+      withLanguage('/events/') +
+      '">' +
+      t('race.find') +
+      '</a>' +
+      '<a class="race-link" href="' +
+      withLanguage('/events/?sport=volleyball') +
+      '">' +
+      t('race.volleyball') +
+      '</a>' +
+      '<a class="race-link" href="' +
+      withLanguage('/events/?sport=frisbee') +
+      '">' +
+      t('race.frisbee') +
+      '</a>' +
+      '<a class="race-link" href="' +
+      withLanguage('/events/?sport=basketball') +
+      '">' +
+      t('race.basketball') +
+      '</a>' +
+      '</div></div>' +
       '<div class="shell nav-shell">' +
       '<div class="nav-left">' +
       '<a class="brand" href="' +

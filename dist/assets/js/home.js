@@ -4,21 +4,49 @@
 
   var KCVA = (window.KCVA = window.KCVA || {});
   var i18n = KCVA.i18n;
-  var eventsApi = KCVA.events;
-  if (!i18n || !eventsApi) return;
+  if (!i18n) return;
 
-  function setHeroBackground(index) {
-    var hero = document.getElementById('home-hero-bg');
-    var event = (index.events || [])[0];
-    if (!hero || !event || !event.heroImage) return;
-    hero.style.backgroundImage = 'url("' + String(event.heroImage).replace(/"/g, '%22') + '")';
+  function renderPartners() {
+    var grid = document.getElementById('home-partner-logos');
+    if (!grid) return;
+
+    fetch('/data/sponsors.json', { cache: 'no-cache', headers: { Accept: 'application/json' } })
+      .then(function (response) {
+        if (!response.ok) throw new Error('Unable to load partners.');
+        return response.json();
+      })
+      .then(function (partners) {
+        if (!Array.isArray(partners) || !partners.length) throw new Error('No partners.');
+        grid.innerHTML = partners
+          .map(function (partner) {
+            var theme = partner.theme === 'dark' ? 'dark' : 'light';
+            var name = String(partner.name || '').replace(/[&<>"']/g, function (character) {
+              return {
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                '"': '&quot;',
+                "'": '&#39;',
+              }[character];
+            });
+            var logo = String(partner.logo || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+            return (
+              '<span class="home-partner-logo home-partner-logo--' +
+              theme +
+              '"><img src="' +
+              logo +
+              '" alt="' +
+              name +
+              '" loading="lazy" decoding="async"></span>'
+            );
+          })
+          .join('');
+        grid.setAttribute('aria-busy', 'false');
+      })
+      .catch(function () {
+        grid.setAttribute('aria-busy', 'false');
+      });
   }
 
-  function boot() {
-    eventsApi.fetchIndex().then(setHeroBackground).catch(function () {
-      // The hero keeps its dark fallback if the index cannot be loaded.
-    });
-  }
-
-  i18n.ready.then(boot);
+  i18n.ready.then(renderPartners);
 })();

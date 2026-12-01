@@ -28,12 +28,15 @@
 
     <main id="main" tabindex="-1">
       <section class="portal-hero home-hero">
-        <div class="portal-hero-bg" id="home-hero-bg" aria-hidden="true"></div>
+        <video class="home-hero-video" autoplay muted loop playsinline preload="auto" poster="/images/home-hero-poster.jpg" width="1280" height="720" aria-hidden="true" tabindex="-1">
+          <source src="/videos/kcva-home-hero.mp4" type="video/mp4">
+        </video>
+        <div class="home-hero-video-mask" aria-hidden="true"></div>
         <div class="shell">
           <div class="portal-content">
             <p class="eyebrow" data-i18n="home.eyebrow">KC VARSITY ASSOCIATION</p>
-            <h1 class="portal-title home-hero-title" data-i18n="home.heroTitle">
-              HIGH SCHOOL VARSITY SPORTS LEAGUE
+            <h1 class="portal-title home-hero-title">
+              <span class="home-hero-highlight" data-i18n="home.heroTitle">HIGH SCHOOL VARSITY SPORTS LEAGUE</span>
             </h1>
             <p class="portal-body" data-i18n="home.body">
               KCVA is a student-driven high school varsity sports league building competitive
@@ -51,82 +54,24 @@
         </div>
       </section>
 
-      <section class="home-section home-stories">
+      <section class="home-section home-intro" aria-label="KCVA introduction and partners">
         <div class="shell">
-          <div class="section-head">
-            <h2 data-i18n="home.exploreTitle">Explore KCVA</h2>
-          </div>
-
-          <div class="story-stack">
-            <article class="story-block">
-              <div class="story-visual" aria-hidden="true">
-                <span class="story-index">01</span>
-                <picture><source type="image/webp" srcset="/images/explore-tournaments-640.webp 640w" sizes="(min-width: 768px) 40vw, 100vw"><img class="story-image" src="/images/explore-tournaments.jpg" alt="" width="640" height="480" loading="eager" decoding="async"></picture>
-              </div>
-              <div class="story-copy">
-                <h3 class="story-title" data-i18n="home.story1Title">Interscholastic Tournaments</h3>
-                <p class="story-text" data-i18n="home.story1Body">
-                  Professional volleyball and ultimate frisbee tournaments built for high school
-                  varsity squads.
-                </p>
-                <a class="story-link" href="/events/">
-                  <span data-i18n="home.story1Link">Explore Events</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-                </a>
-              </div>
+          <div class="home-intro-grid">
+            <article class="home-what">
+              <p class="eyebrow" data-i18n="home.whatEyebrow">ABOUT THE LEAGUE</p>
+              <h2 data-i18n="home.whatTitle">WHAT IS KCVA</h2>
+              <p data-i18n="home.whatBody">
+                KCVA is a student-driven high school varsity sports league connecting school teams
+                through volleyball, ultimate frisbee, and basketball. We build competitive
+                tournaments, a strong campus community, and real experience for young organizers.
+              </p>
+              <a class="btn btn-solid" href="/about-kcva/" data-i18n="home.whatCta">Learn More</a>
             </article>
-
-            <article class="story-block">
-              <div class="story-visual" aria-hidden="true">
-                <span class="story-index">02</span>
-                <picture><source type="image/webp" srcset="/images/explore-community-800.webp 800w, /images/explore-community-1400.webp 1400w" sizes="(min-width: 1024px) 42vw, (min-width: 768px) 48vw, 100vw"><img class="story-image" src="/images/explore-community.jpg" alt="" width="1400" height="807" loading="eager" decoding="async"></picture>
-              </div>
-              <div class="story-copy">
-                <h3 class="story-title" data-i18n="home.story2Title">Athlete &amp; Campus Community</h3>
-                <p class="story-text" data-i18n="home.story2Body">
-                  Fostering sportsmanship, varsity pride, and peer collaboration across schools.
-                </p>
-                <a class="story-link" href="/about-kcva/">
-                  <span data-i18n="home.story2Link">About KCVA</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-                </a>
-              </div>
-            </article>
-
-            <article class="story-block">
-              <div class="story-visual" aria-hidden="true">
-                <span class="story-index">03</span>
-                <picture><source type="image/webp" srcset="/images/explore-apparel-800.webp 800w, /images/explore-apparel-1400.webp 1400w" sizes="(min-width: 768px) 40vw, 100vw"><img class="story-image" src="/images/explore-apparel.jpg" alt="" width="1400" height="1400" loading="eager" decoding="async"></picture>
-              </div>
-              <div class="story-copy">
-                <h3 class="story-title" data-i18n="home.story3Title">Official League Apparel &amp; Gear</h3>
-                <p class="story-text" data-i18n="home.story3Body">
-                  KCVA varsity gear, commemorative tournament jerseys, and athletic accessories.
-                </p>
-                <a class="story-link" href="/shop">
-                  <span data-i18n="home.story3Link">Visit Shop</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                </a>
-              </div>
-            </article>
-
-            <article class="story-block">
-              <div class="story-visual" aria-hidden="true">
-                <span class="story-index">04</span>
-                <picture><source type="image/webp" srcset="/images/explore-sponsorship-800.webp 800w, /images/explore-sponsorship-1400.webp 1400w" sizes="(min-width: 1024px) 42vw, (min-width: 768px) 48vw, 100vw"><img class="story-image" src="/images/explore-sponsorship.jpg" alt="" width="1400" height="989" loading="eager" decoding="async"></picture>
-              </div>
-              <div class="story-copy">
-                <h3 class="story-title" data-i18n="home.story4Title">Strategic Brand Sponsorship</h3>
-                <p class="story-text" data-i18n="home.story4Body">
-                  Connecting premium brands with high-school youth culture and on-site tournament
-                  exposure.
-                </p>
-                <a class="story-link" href="/sponsorship/">
-                  <span data-i18n="home.story4Link">Sponsorship Opportunities</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-                </a>
-              </div>
-            </article>
+            <aside class="home-partners" aria-labelledby="home-partners-title">
+              <h2 id="home-partners-title" data-i18n="home.partnersTitle">PARTNERS</h2>
+              <div class="home-partner-grid" id="home-partner-logos" aria-busy="true"></div>
+              <a class="btn btn-solid" href="/sponsorship/" data-i18n="home.partnersCta">Become a Partner</a>
+            </aside>
           </div>
         </div>
       </section>

@@ -254,5 +254,16 @@
   "shop.eventsCta": "浏览赛事",
   "profile.back": "返回管理团队",
   "profile.loading": "正在加载人物介绍…",
-  "profile.notFound": "未找到该人物介绍。"
+  "profile.notFound": "未找到该人物介绍。",
+  "race.label": "快速赛事导航",
+  "race.find": "找到我的比赛",
+  "race.volleyball": "排球",
+  "race.frisbee": "飞盘",
+  "race.basketball": "篮球",
+  "home.whatEyebrow": "关于联赛",
+  "home.whatTitle": "什么是 KCVA",
+  "home.whatBody": "KCVA 是面向高中校队的校际体育联赛，通过排球、极限飞盘与篮球连接校园球队。我们打造专业赛事、校园社群，并为学生组织者提供真实的实践平台。",
+  "home.whatCta": "了解更多",
+  "home.partnersTitle": "合作伙伴",
+  "home.partnersCta": "成为合作伙伴"
 }
